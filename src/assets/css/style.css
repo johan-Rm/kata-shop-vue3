@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "./cart-notice.css";
+
+@theme {
+  --color-primary: #c54a31;
+  --color-secondary: #211d33;
+}
+
+@layer base {
+  /* Accessibility: prevent the sticky header from obscuring scroll targets. */
+  html {
+    scroll-padding-top: 6rem;
+  }
+
+  /* Accessibility: provide a visible indicator for keyboard focus. */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+
+  button {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-sm bg-primary text-white;
+  }
+
+  button:enabled:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}

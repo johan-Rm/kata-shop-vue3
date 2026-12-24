@@ -1,0 +1,13 @@
+/* Accessibility: skip decorative motion when reduced motion is requested. */
+@media (prefers-reduced-motion: no-preference) {
+  .result-enter {
+    animation: result-enter 220ms ease-out backwards;
+  }
+
+  @keyframes result-enter {
+    from {
+      opacity: 0.75;
+      transform: translateY(8px);
+    }
+  }
+}

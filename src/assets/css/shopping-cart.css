@@ -1,0 +1,11 @@
+/* Accessibility: skip decorative motion when reduced motion is requested. */
+@media (prefers-reduced-motion: no-preference) {
+  .cart-item-leave-active {
+    transition: opacity 220ms ease-in;
+    pointer-events: none;
+  }
+
+  .cart-item-leave-to {
+    opacity: 0;
+  }
+}

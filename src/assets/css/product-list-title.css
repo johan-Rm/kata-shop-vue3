@@ -1,0 +1,27 @@
+.title-accent::after {
+  position: absolute;
+  right: 0;
+  bottom: -0.1em;
+  left: 0;
+  height: 0.075em;
+  border-radius: 999px;
+  background: var(--color-primary);
+  content: "";
+}
+
+/* Accessibility: skip decorative motion when reduced motion is requested. */
+@media (prefers-reduced-motion: no-preference) {
+  .title-accent::after {
+    transform-origin: left;
+    animation: draw-underline 350ms ease-out both;
+  }
+}
+
+@keyframes draw-underline {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

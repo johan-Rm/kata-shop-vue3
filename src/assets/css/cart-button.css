@@ -1,0 +1,21 @@
+/* Accessibility: skip decorative motion when reduced motion is requested. */
+@media (prefers-reduced-motion: no-preference) {
+  .cart-count-enter-active {
+    animation: count-pop 240ms cubic-bezier(0.2, 0, 0, 1);
+  }
+}
+
+@keyframes count-pop {
+  0% {
+    transform: scale(0.88);
+  }
+
+  55% {
+    transform: scale(1.23);
+    background-color: rgb(255 255 255 / 25%);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}

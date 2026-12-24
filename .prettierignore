@@ -1,0 +1,12 @@
+AGENTS.md
+.github/
+Instruction.md
+.tools/
+dist/
+reports/
+dev-book/
+
+src/auto-imports.d.ts
+src/components.d.ts
+
+*.har

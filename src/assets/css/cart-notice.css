@@ -1,0 +1,20 @@
+/* Accessibility: skip decorative motion when reduced motion is requested. */
+@media (prefers-reduced-motion: no-preference) {
+  .cart-notice-enter-active {
+    transition:
+      transform 230ms cubic-bezier(0.2, 0, 0, 1),
+      opacity 160ms ease-out;
+  }
+
+  .cart-notice-leave-active {
+    transition:
+      transform 170ms ease-in,
+      opacity 170ms ease-in;
+  }
+
+  .cart-notice-enter-from,
+  .cart-notice-leave-to {
+    transform: translateY(var(--cart-notice-offset, -18px));
+    opacity: 0;
+  }
+}
